@@ -1,6 +1,6 @@
 # Fadeline Cut Agent
 
-A booking agent for Fadeline Cut, a fictional barbershop with 5 services and 2 chairs. Built on Agentplace as a test task for the AI Deployment Manager role.
+A booking agent for Fadeline Cut, a fictional barbershop with 5 services and 2 chairs. Built on Agentplace, with the setup, tests and launch checklist documented in a handover doc.
 
 ## Links
 
